@@ -1,0 +1,25 @@
+ata0 master: Generic 1234 ATA-6 Hard-Disk (  59 MBytes)
+
+Press F12 for boot menu.
+
+Booting from Floppy...
+
+IceCityOS is booting ...
+
+
+Now we are in setup ...
+
+Cursor POS:1800
+Memory SIZE:3C00KB
+
+HD Info
+Cylinders:0079
+Headers:0010
+Secotrs:003F
+Partition table ok.
+46074/60000 free blocks
+19229/20000 free inodes
+3421 buffers = 3503104 bytes buffer space
+Free mem: 12582912 bytes
+ Ok.
+[/usr/root]# ß

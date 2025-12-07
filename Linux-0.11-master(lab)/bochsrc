@@ -1,0 +1,28 @@
+# ------------------ BIOS 和 VGA ------------------
+romimage: file=$BXSHARE/BIOS-bochs-latest
+vgaromimage: file=$BXSHARE/VGABIOS-lgpl-latest
+
+# ------------------ 内存 ------------------
+megs: 16           # 模拟 16MB 内存
+
+# ------------------ 显示 ------------------
+display_library: sdl
+# 如果在终端，可以改成 curses 模式：
+# display_library: curses
+
+# ------------------ 软盘 A ------------------
+floppya: 1_44="Image", status=inserted
+
+# ------------------ 硬盘 C ------------------
+# 自动适配硬盘映像大小
+ata0-master: type=disk, path="hdc-0.11.img", mode=flat
+
+# ------------------ 启动顺序 ------------------
+boot: a          # 先从软盘启动
+
+
+
+# ------------------ 日志和时钟 ------------------
+log: bochsout.txt
+clock: sync=realtime, time0=local
+
